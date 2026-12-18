@@ -1,5 +1,7 @@
 # `gotia`: Go Test Impact Analysis
 
+Pronounced **GOH-shuh**.
+
 gotia runs only the Go tests that a pull request can affect, so you stop
 paying CI runners to run the rest. It selects single test functions and single
 [testify](https://github.com/stretchr/testify) suite methods, not only
